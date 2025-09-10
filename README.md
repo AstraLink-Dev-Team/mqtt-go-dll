@@ -8,10 +8,10 @@ Overview
   - out/windows-<arch>/mqttdll.h (auto-generated C header with function prototypes)
 
 Quick Links
-- Usage from C/C++ (Windows): usage_documentation/c_cpp.md
-- Usage from C# (.NET on Windows): usage_documentation/csharp.md
-- Usage from Rust (Windows): usage_documentation/rust.md
-- Usage from Go (calling the DLL on Windows): usage_documentation/golang.md
+- Usage from C/C++ (Windows): [usage_documentation/c_cpp.md](usage_documentation/c_cpp.md)
+- Usage from C# (.NET on Windows): [usage_documentation/csharp.md](usage_documentation/csharp.md)
+- Usage from Rust (Windows): [usage_documentation/rust.md](usage_documentation/rust.md)
+- Usage from Go (calling the DLL on Windows): [usage_documentation/golang.md](usage_documentation/golang.md)
 
 Build Instructions (Windows)
 - Prerequisites:
